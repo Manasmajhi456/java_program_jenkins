@@ -7,7 +7,6 @@ public class Main {
         System.out.println(new Date());
         System.out.println("hello");
         System.out.println("manas");
-        System.out.println("majhi");
 
     }
 }
